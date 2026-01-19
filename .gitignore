@@ -1,0 +1,4 @@
+pythia_model_and_tokenizer
+hidden_states_result
+*.env
+*.DS_Store
